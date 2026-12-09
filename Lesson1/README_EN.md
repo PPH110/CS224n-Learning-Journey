@@ -5,11 +5,12 @@ This directory contains study materials and companion blog posts for **Week 1 of
 ## Directory Structure
 
 ```
-lesson1/
+Lesson1/
 ├── CS224N_Week1_Blog.docx     # Chinese blog (Word)
 ├── CS224N_Week1_Blog.pdf      # Chinese blog (PDF)
 ├── CS224N_Week1_Blog_EN.docx  # English blog (Word)
 ├── CS224N_Week1_Blog_EN.pdf   # English blog (PDF)
+├── CS224n-EmbeddingLab/       # Word vector comparison experiments
 └── Week1/                     # Course materials
     ├── Lecture1/              # Lecture 1: Word Vectors I
     ├── Lecture2/              # Lecture 2: Word Vectors II
@@ -28,6 +29,19 @@ lesson1/
 | `CS224N_Week1_Blog_EN.pdf` | PDF export of the English blog post |
 
 > The blog's main thread: starting from "a small problem in the search box," it explains how a computer learns word-to-word relationships from a corpus.
+
+## CS224n-EmbeddingLab / Word Vector Comparison
+
+A runnable hands-on experiment that pits the classic methods from the course against current mainstream embeddings on the same small tasks: three experiments (nearest neighbours, the polysemy of "bank", passage retrieval), three visualizations, and a pre-executed Jupyter notebook. See `CS224n-EmbeddingLab/README.md` for details.
+
+| File | Description |
+| :-- | :-- |
+| `CS224n-EmbeddingLab/README.md` | Experiment walkthrough (Chinese, with results and interpretation) |
+| `CS224n-EmbeddingLab/README_EN.md` | Experiment walkthrough (English) |
+| `CS224n-EmbeddingLab/run_experiments.py` | Main script: implements the three experiments + plotting |
+| `CS224n-EmbeddingLab/embedding-experiments.ipynb` | Executed Jupyter version |
+| `CS224n-EmbeddingLab/examples.json` / `results.json` | Labelled data / full scores and rankings |
+| `CS224n-EmbeddingLab/figures/` | The three result figures |
 
 ## Week1 / Course Materials
 
