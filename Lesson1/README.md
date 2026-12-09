@@ -5,11 +5,12 @@
 ## 目录结构
 
 ```
-lesson1/
+Lesson1/
 ├── CS224N_Week1_Blog.docx     # 中文版博客（Word）
 ├── CS224N_Week1_Blog.pdf      # 中文版博客（PDF）
 ├── CS224N_Week1_Blog_EN.docx  # 英文版博客（Word）
 ├── CS224N_Week1_Blog_EN.pdf   # 英文版博客（PDF）
+├── CS224n-EmbeddingLab/       # 词向量对比实验（说明、代码、结果图）
 └── Week1/                     # 课程配套资料
     ├── Lecture1/              # Lecture 1：Word Vectors I
     ├── Lecture2/              # Lecture 2：Word Vectors II
@@ -28,6 +29,19 @@ lesson1/
 | `CS224N_Week1_Blog_EN.pdf`  | 英文版博客的 PDF |
 
 > 博客主线：从「搜索框里的一点小麻烦」出发，讲清楚计算机如何从语料中学习词与词的关系。
+
+## CS224n-EmbeddingLab / 词向量对比实验
+
+一个可运行的动手实验：把课程里的经典方法与当前主流 embedding 放在同一组小任务上对比，包含三个实验（近义词判断、bank 一词多义、段落检索）、三张可视化图和已跑通的 Jupyter notebook。详细说明见 `CS224n-EmbeddingLab/README.md`。
+
+| 文件 | 说明 |
+|:--- |:--- |
+| `CS224n-EmbeddingLab/README.md` | 实验说明（中文，含结果与解读） |
+| `CS224n-EmbeddingLab/README_EN.md` | 实验说明（英文） |
+| `CS224n-EmbeddingLab/run_experiments.py` | 主脚本：三个实验的实现 + 画图 |
+| `CS224n-EmbeddingLab/embedding-experiments.ipynb` | 已跑通的 Jupyter 版 |
+| `CS224n-EmbeddingLab/examples.json` / `results.json` | 标注数据 / 完整分数与排序 |
+| `CS224n-EmbeddingLab/figures/` | 三张结果图 |
 
 ## Week1 / 课程资料
 
